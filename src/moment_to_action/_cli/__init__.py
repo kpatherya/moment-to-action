@@ -32,7 +32,7 @@ from ._params import BASED_INT
 )
 @click.pass_context
 def cli(ctx: click.Context, *, verbose: bool, seed: int | None) -> None:
-    """MTJ array simulation tool."""
+    """Moment2Action edge-AI inference tool."""
     # Load config first so log_level is available
     path_manager = PathManager()
     config = load_config(path_manager.app_config_file)
