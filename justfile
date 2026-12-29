@@ -33,7 +33,7 @@ test-k expr *args:
 
 # Generate HTML coverage report and serve it on localhost:8000
 coverage-html *args:
-    @just --justfile {{justfile()}} test-all --cov-report=html:{{cov_path_html}} {{args}}
+    @just --justfile {{justfile()}} test --cov-report=html:{{cov_path_html}} {{args}}
     @echo "Coverage report at http://localhost:8000 — Ctrl-C to stop"
     cd {{cov_path_html}} && python -m http.server 8000
 
